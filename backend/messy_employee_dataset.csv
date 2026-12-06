@@ -1,0 +1,67 @@
+emp_id,name,age,city,department,salary,experience_years,performance_score,join_date
+1034,Sneha Nair,33,Chennai,HR,2500,11,3.3,2022-11-17
+1060,Sneha Menon,52,Chennai,Finance,52040,7,4.6,2016-10-23
+1004,Vikram Iyer,36,Delhi,Engineering,68349,3,3.4,15/03/2019
+1012,Suresh Sharma,30,NA,Sales,45242,8,3.6,2011-07-13
+1010,Ananya Rao,250,Pune,Engineering,80035,5,3.2,2013-12-18
+1046,Karthik Das,55,Bengaluru,Engineering,77622,19,3.0,2010-12-14
+1030,ARJUN REDDY,34,Bengaluru,Sales,59498,3,4.2,2013-07-04
+1016,Arjun Menon,23,Hyderabad,HR,45621,1,,2024-06-27
+1022,Rahul Rao,36,Hyderabad,Engineering,69335,14,4.8,2019-10-16
+1008,Divya Iyer,57,Pune,Sales,,6,3.7,2014-11-23
+1042,Suresh Patel,99,Mumbai,Finance,53542,13,4.7,2023-08-08
+1029,Aarav Gupta,26,Bengaluru,Marketing,62142,4,-2.0,2023-09-06
+1031,Ananya Das,25,Hyderabad,Marketing,45686,3,4.1,
+1038,Suresh Iyer,39,Mumbai,Engineering,79478,17,4.3,2018-01-04
+1017,Ananya Sharma,38,Hyderabad,Engineering,67580,3,4.3,2023-02-25
+1024,Pooja Sharma,29,Bengaluru,Finance,N/A,7,3.3,2023-02-08
+1044,Pooja Reddy,40,Delhi,Engineering,81692,13,4.2,2023-09-11
+1019,Amit Menon,35,Pune,HR,45214,13,5.0,2020-06-15
+1041,Divya Iyer,38,Mumbai,Finance,55801,14,2.6,2031-01-15
+1057,Karthik Menon,51,Mumbai,Marketing,58554,15,3.1,2013-11-09
+1007,Karthik Nair,52,Pune,Sales,51954,6,3.4,2013-11-09
+1050,Karthik Menon,23,Delhi,Engineering,74401,1,3.6,2019-10-21
+1013,Meera Menon,39,Hyderabad,Marketing,43376,60,4.3,2020-09-25
+1037,Arjun Rao,39,Bengaluru,Engineering,68024,null,3.6,2014-01-01
+1033,Aarav Rao,29,Bengaluru,Sales,57617,7,3.8,2012-06-03
+1044,Pooja Reddy,40,Delhi,Engineering,81692,13,4.2,2023-09-11
+1047,Arjun Menon,35,Delhi,Sales ,54132,3,4.9,2024-06-20
+1045,,34,Hyderabad,Sales,48698,2,2.8,2016-06-24
+1005,Suresh Sharma,52,Hyderabad,Engineering,950000,13,2.7,2014-11-20
+1014,Suresh Gupta,30,Delhi,Engineering,79246,6,3.6,2021-12-09
+1021,Aarav Reddy,26,Mumbai,,37208,2,4.6,2011-09-08
+1006,Divya Patel,27,bengaluru,Engineering,72467,5,3.2,2011-04-28
+1036,Rohan Nair,thirty-two,Hyderabad,Marketing,49901,19,3.4,2020-11-28
+1040,Sneha Sharma,45,Mumbai,Engineering,73176,22,2.8,2022-09-28
+1043,Pooja Rao,45,Delhi,HR,42457,8,2.6,2013-07-11
+1051,Meera Rao,51,Pune,Engineering,72002,17,47.0,2024-12-06
+1009,Ananya Gupta,26,Mumbai,Marketing,"$52,000",4,3.5,2011-04-19
+1030,Arjun Reddy,34,Bengaluru,Sales,59498,3,4.2,2013-07-04
+1011,Vikram Das,50,Hyderabad,Marketing,56087,12,3.0,2012-09-16
+1026,Priya Sharma,-3,Bengaluru,Marketing,46056,25,4.6,2012-07-16
+1022,Rahul Rao,36,Hyderabad,Engineering,69335,14,4.8,2019-10-16
+1058,Meera Patel,40,Chennai,Marketing,45538,18,3.2,2014-06-11
+1002,Karthik Sharma,24,Bengaluru,Marketing,50164,2,3.8,2010-09-07
+1052,Vikram Menon,44,Bengaluru,Sales,47696,22,3.3,2022-04-05
+1028,Neha Menon,54,Mumbai,Finance,56222,10,3.0,2010-10-24
+1018,Suresh Iyer,31,Pune,Marketing,1200000,9,2.9,2018-10-14
+1059,Priya Iyer,32,Mumbai,Marketing,55551,10,2.9,2013-02-14
+1032,Ananya Gupta,38,Delhi,Hr,77969,5,4.2,2014-08-11
+1015,Suresh Iyer,55,  Delhi ,Marketing,52779,21,3.8,2013-03-12
+1039,Amit Iyer,57,Bangalore,Sales,52098,19,3.9,2016-03-02
+1056,Suresh Rao,,Hyderabad,HR,54511,11,4.9,2024-08-20
+1053,Aarav Patel,53,?,Sales,42386,15,3.5,2020-10-07
+1048,Rahul Reddy,42,Hyderabad,Engineering,75134,20,3.5,2016-12-10
+1035,Rahul Menon,42,Pune,Sales,43394,5,3.2,2024-02-24
+1027,Ananya Singh,26,Mumbai,Finance,62418,1,5.0,"March 5, 2021"
+1054,Meera Singh,38,Mumbai,Finance,50181,16,4.7,2024-02-25
+1055,Ananya Iyer,56,Chennai,Finance,51645,18,3.1,2023-02-15
+1025,Ananya Menon,51,Mumbai,HR,48824,6,3.2,2013-02-15
+1014,Suresh Gupta,30,Delhi,Engineering,79247,6,3.6,2021-12-09
+1020,Meera Reddy,38,Mumbai,engineering,45098,11,2.6,2018-04-19
+1023,Suresh Rao,49,MUMBAI,HR,38090,4,4.1,2015-07-14
+1007,Karthik Nair,52,Pune,Sales,51954,6,3.4,2013-11-09
+1001,Aarav Nair,38,Mumbai,Sales,44572,16,2.8,2021-09-03
+1022,Rahul Rao,36,Hyderabad,Engineering,69335,14,4.8,2019-10-16
+1049,Rohan Patel,49,Pune,Marketing,55423,22,4.4,2020/07/09
+1003,Karthik Patel,,Hyderabad,Marketing,52115,1,4.4,2012-12-14
